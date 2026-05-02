@@ -1,0 +1,122 @@
+/* GLOBAL */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #3e2c2c;
+}
+
+/* SECTIONS */
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* HERO */
+#hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("hero.jpeg") center/cover no-repeat;
+  color: white;
+}
+
+/* STORY */
+#story {
+  background:
+    linear-gradient(rgba(255,245,240,0.6), rgba(255,245,240,0.6)),
+    url("bg.jpeg") center/cover no-repeat;
+}
+
+/* YOU ARE */
+#you {
+  background:
+    linear-gradient(rgba(255,245,240,0.65), rgba(255,245,240,0.65)),
+    url("you.png") center/cover no-repeat;
+}
+
+/* FINAL */
+#final {
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("final.jpeg") center/cover no-repeat;
+  color: white;
+}
+
+/* TEXT */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+p {
+  max-width: 500px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+/* BUTTON */
+.btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border-radius: 30px;
+  background: #3e2c2c;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+/* STORY CARDS */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 700px;
+  margin-top: 20px;
+}
+
+/* CARD (USED EVERYWHERE) */
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  width: 200px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* IMAGE INSIDE CARD */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* YOU SECTION ROWS */
+.row-top,
+.row-middle,
+.row-bottom {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* SMALL POLISH */
+.row-top { margin-top: 20px; }
